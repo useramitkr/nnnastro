@@ -1,0 +1,210 @@
+{
+    "1": {
+      "title": "Mulank 1 - The Leader",
+      "element": "Sun",
+      "traits": [
+        "Independent",
+        "Ambitious",
+        "Innovative",
+        "Confident",
+        "Goal-Oriented"
+      ],
+      "description": "People with Mulank 1 are natural leaders. Influenced by the Sun, they radiate energy, charisma, and individuality. They're visionaries who often lead from the front, inspiring others with their confidence and determination.",
+      "strengths": [
+        "Strong leadership skills",
+        "High self-confidence",
+        "Ability to start new ventures"
+      ],
+      "challenges": [
+        "Can be overly stubborn",
+        "May struggle with authority",
+        "Tendency to be self-centered"
+      ],
+      "lifePurpose": "To lead and inspire others with your vision and courage."
+    },
+    "2": {
+      "title": "Mulank 2 - The Diplomat",
+      "element": "Moon",
+      "traits": [
+        "Sensitive",
+        "Cooperative",
+        "Intuitive",
+        "Empathetic",
+        "Supportive"
+      ],
+      "description": "Mulank 2 individuals are peacekeepers. Ruled by the Moon, they are highly emotional, intuitive, and nurturing. They work best behind the scenes, supporting others and bringing harmony to their surroundings.",
+      "strengths": [
+        "Excellent mediators",
+        "Emotionally intelligent",
+        "Team players"
+      ],
+      "challenges": [
+        "Overly sensitive",
+        "May lack self-confidence",
+        "Can be indecisive"
+      ],
+      "lifePurpose": "To heal and support others by bringing balance and harmony."
+    },
+    "3": {
+      "title": "Mulank 3 - The Creative",
+      "element": "Jupiter",
+      "traits": [
+        "Expressive",
+        "Optimistic",
+        "Creative",
+        "Sociable",
+        "Artistic"
+      ],
+      "description": "Mulank 3 people are driven by self-expression and creativity. They are ruled by Jupiter and often find fulfillment in art, communication, or teaching. They’re vibrant personalities who uplift others with their joy and wisdom.",
+      "strengths": [
+        "Great communicators",
+        "Inspiring and joyful",
+        "Naturally creative"
+      ],
+      "challenges": [
+        "Can be scattered or unfocused",
+        "Tendency to procrastinate",
+        "May avoid deeper responsibilities"
+      ],
+      "lifePurpose": "To inspire others through your expression, joy, and creativity."
+    },
+    "4": {
+      "title": "Mulank 4 - The Builder",
+      "element": "Rahu (North Node)",
+      "traits": [
+        "Practical",
+        "Reliable",
+        "Disciplined",
+        "Grounded",
+        "Methodical"
+      ],
+      "description": "Those with Mulank 4 are practical and grounded individuals who value structure and hard work. They are systematic and dependable, making them excellent organizers and builders of long-term plans.",
+      "strengths": [
+        "Disciplined and persistent",
+        "Excellent planners",
+        "Loyal and honest"
+      ],
+      "challenges": [
+        "Stubbornness",
+        "Overly rigid thinking",
+        "Struggles with change"
+      ],
+      "lifePurpose": "To create lasting value through hard work, structure, and discipline."
+    },
+    "5": {
+      "title": "Mulank 5 - The Adventurer",
+      "element": "Mercury",
+      "traits": [
+        "Versatile",
+        "Energetic",
+        "Curious",
+        "Adaptable",
+        "Communicative"
+      ],
+      "description": "Mulank 5 individuals are lively, adaptable, and always seeking new experiences. Governed by Mercury, they are quick thinkers who thrive on freedom and change. They’re natural communicators and love connecting with people.",
+      "strengths": [
+        "Adaptability",
+        "Excellent at communication",
+        "Quick decision-making"
+      ],
+      "challenges": [
+        "Restlessness",
+        "Difficulty with routine",
+        "May struggle to finish tasks"
+      ],
+      "lifePurpose": "To explore the world, share knowledge, and embrace change with grace."
+    },
+    "6": {
+      "title": "Mulank 6 - The Nurturer",
+      "element": "Venus",
+      "traits": [
+        "Caring",
+        "Responsible",
+        "Charming",
+        "Loving",
+        "Artistic"
+      ],
+      "description": "Those with Mulank 6 are natural caregivers and beautifiers. Ruled by Venus, they love harmony, beauty, and responsibility. They often find fulfillment in family, relationships, or artistic pursuits.",
+      "strengths": [
+        "Loving and loyal",
+        "Aesthetic sense",
+        "Strong sense of duty"
+      ],
+      "challenges": [
+        "Can become overprotective",
+        "May avoid conflict",
+        "Difficulty setting boundaries"
+      ],
+      "lifePurpose": "To serve and protect with love, beauty, and compassion."
+    },
+    "7": {
+      "title": "Mulank 7 - The Seeker",
+      "element": "Ketu (South Node)",
+      "traits": [
+        "Introspective",
+        "Analytical",
+        "Spiritual",
+        "Mysterious",
+        "Wise"
+      ],
+      "description": "Mulank 7 individuals are deep thinkers and seekers of truth. Influenced by Ketu, they are often drawn to spirituality, mysticism, and inner knowledge. They value solitude and depth over superficiality.",
+      "strengths": [
+        "Spiritual awareness",
+        "Analytical mind",
+        "Wise and intuitive"
+      ],
+      "challenges": [
+        "May isolate themselves",
+        "Overthink situations",
+        "Emotionally distant"
+      ],
+      "lifePurpose": "To seek deeper truths and help others understand the mysteries of life."
+    },
+    "8": {
+      "title": "Mulank 8 - The Powerhouse",
+      "element": "Saturn",
+      "traits": [
+        "Ambitious",
+        "Strong-willed",
+        "Disciplined",
+        "Mature",
+        "Authoritative"
+      ],
+      "description": "People with Mulank 8 are powerful and determined. Governed by Saturn, they often face challenges early in life but emerge wiser and stronger. They’re meant for transformation, growth, and mastery over adversity.",
+      "strengths": [
+        "Persistence and patience",
+        "Strategic thinking",
+        "Ability to overcome hardship"
+      ],
+      "challenges": [
+        "May appear cold or distant",
+        "Prone to overworking",
+        "Can attract karmic lessons"
+      ],
+      "lifePurpose": "To master life's lessons and lead with integrity and power."
+    },
+    "9": {
+      "title": "Mulank 9 - The Humanitarian",
+      "element": "Mars",
+      "traits": [
+        "Compassionate",
+        "Courageous",
+        "Generous",
+        "Determined",
+        "Emotional"
+      ],
+      "description": "Mulank 9 individuals are warriors of love and justice. Ruled by Mars, they are courageous, selfless, and always ready to help others. Their journey often involves sacrifice and a deep desire to make the world better.",
+      "strengths": [
+        "Strong moral sense",
+        "Protective and brave",
+        "Inspiring leaders"
+      ],
+      "challenges": [
+        "Can be impulsive",
+        "May carry emotional burdens",
+        "Struggles with letting go"
+      ],
+      "lifePurpose": "To serve humanity with passion, strength, and compassion."
+    }
+  }
+  
