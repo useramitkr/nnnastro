@@ -35,7 +35,7 @@ const Homepage: React.FC = () => {
 
                         <button className='bg-[#FDF2C3] hover:bg-[#AF8C52] text-black hover:text-white p-3 rounded-2xl cursor-pointer'
                             onClick={() => router.push("/dashboard")}>
-                            Know More Numerology</button>
+                            Dashboard</button>
                     </div>
                 </div>
             </section>

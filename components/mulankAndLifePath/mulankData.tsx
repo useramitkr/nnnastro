@@ -1,6 +1,6 @@
 'use client';
 
-import { getSavedNumerologyData } from '@/api/functions/savedData.function.';
+import { getSavedNumerologyData } from '@/api/functions/savedData.function';
 import { useRouter } from 'next/router';
 import { useEffect, useState } from 'react';
 

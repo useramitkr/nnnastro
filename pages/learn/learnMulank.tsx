@@ -4,7 +4,7 @@ import { MulankType } from '@/typescript/jsonData.interface';
 
 const mulankJsonData = mulankDataJson as MulankType;
 
-const Mulank = () => {
+const LearnMulank = () => {
   return (
     <div className="max-w-5xl mx-auto p-4 space-y-6">
       {Object.entries(mulankDataJson).map(([key, value]) => (
@@ -46,4 +46,4 @@ const Mulank = () => {
   );
 };
 
-export default Mulank;
+export default LearnMulank;
