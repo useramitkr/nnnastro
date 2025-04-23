@@ -3,6 +3,7 @@ import Mulank from '@/components/mulankAndLifePath/mulankData';
 import MatchedMulank from '@/components/mulankAndLifePath/matchedMulank';
 import { NumerologyData } from '@/typescript/dashboard.interface';
 import React, { useEffect, useState } from 'react'
+import MatchedLifePath from '@/components/mulankAndLifePath/matchedLifePath';
 // import mulankData from '@/numberData/mulank.json';
 
 const Dashboard: React.FC = () => {
@@ -32,6 +33,7 @@ const Dashboard: React.FC = () => {
     <>
       <div><Mulank /></div>
       <div className='flex items-center justify-center w-[80%] my-3 mx-auto'><MatchedMulank /></div>
+      <div className='flex items-center justify-center w-[80%] my-3 mx-auto'><MatchedLifePath /></div>
 
 
     </>
