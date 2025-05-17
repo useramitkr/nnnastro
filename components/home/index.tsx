@@ -24,7 +24,7 @@ const Homepage: React.FC = () => {
             <section
                 className="text-center min-h-screen flex flex-col items-center justify-center text-white bg-cover bg-no-repeat"
                 style={{
-                    backgroundImage: "url('/images/homeBG.jpg')",
+                    backgroundImage: "url('/images/homeBG.webp')",
                     backgroundPosition: `${position.x}% ${position.y}%`,
                     transition: 'background-position 5s ease-out'
                 }}
