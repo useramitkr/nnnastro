@@ -85,7 +85,7 @@ const Homepage: React.FC = () => {
                     </div>
                     <div>
                         <button
-                            onClick={() => router.push('/mulankUpdate')}
+                            onClick={() => router.push('/dashboard/mulankUpdate')}
                             className="px-10 py-3 rounded-xl border border-black text-black bg-[#f0aa1fd0]
                                 hover:bg-black hover:text-white shadow-lg hover:shadow-2xl
                                 transform hover:scale-105 transition duration-300 ease-in-out font-semibold tracking-wide cursor-pointer hover:border-[#f0aa1f] uppercase">
